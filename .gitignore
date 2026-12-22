@@ -1,0 +1,11 @@
+# Binary from `go build`
+build/
+
+# Test and coverage output
+*.test
+*.out
+
+# Secrets
+.env
+*.pem
+*.key

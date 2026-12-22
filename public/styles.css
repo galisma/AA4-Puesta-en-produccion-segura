@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+html {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+body {
+    background-color: grey;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+h1 {
+    color: white;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+    flex-direction: column;
+}
